@@ -14,6 +14,7 @@ The goal is to practice **time series analysis** with real data using Python and
   - Reshape data using `stack()` and `period_range()`
   - Compute annual and decadal averages with `resample()` and `rolling()`
   - Visualize long-term temperature trends
+  - Visualize cycles and seasonality 
 
 ---
 
